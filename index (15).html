@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SportGear: Sports &amp; Fitness Equipment</title>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="#home">SportGear</a>
+    <form id="search" role="search">
+      <input name="q" type="search" placeholder="Search products" aria-label="Search products">
+      <button class="btn">Search</button>
+    </form>
+    <button id="menu" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#shop">All products</a>
+      <a href="#shop-Footwear">Footwear</a>
+      <a href="#shop-Apparel">Apparel</a>
+      <a href="#shop-Gym Equipment">Gym</a>
+      <a href="#shop-Team Sports">Team sports</a>
+      <a href="#shop-Accessories">Accessories</a>
+      <a href="#account">Account</a>
+      <a href="#cart">Cart (<span id="count">0</span>)</a>
+    </nav>
+  </header>
+
+  <main id="app"></main>
+  <div id="toast" role="status"></div>
+
+  <footer>
+    <a href="#about">About us</a>
+    <a href="#contact">Contact us</a>
+    <a href="#login">Login / Register</a>
+    <p>SportGear is a student demo store. No real orders or payments.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
